@@ -3,7 +3,7 @@ import { QUALITY_LABEL, TASK_LABEL, TIER_LABEL } from './labels';
 import type { ModelSpec, QualityReq, TaskType, Tier } from './types';
 import type { WorkloadLine } from './schema';
 
-export const PRICING_VERSION = '2026-12-18';
+export const PRICING_VERSION = '2026-12-19';
 export const COMMIT_DISCOUNT = 0.2; // Meterline flat discount, stated assumption
 export const LEVER_ORDER = ['downgrade', 'routing', 'caching', 'batch', 'committed'] as const;
 export type LeverId = (typeof LEVER_ORDER)[number];

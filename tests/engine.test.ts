@@ -125,10 +125,10 @@ describe('cost engine', () => {
     expect(r.stages.committed).toBeCloseTo(r.optimisedCost * (COMMIT_DISCOUNT / (1 - COMMIT_DISCOUNT)), 6);
   });
 
-  it('is honest when the setup is already efficient', () => {
+it('is honest when the setup is already efficient', () => {
     const a = analyze([
       line({
-        modelId: 'groq:gpt-oss-20b',
+        modelId: 'groq:llama-3.1-8b-instant',
         task: 'classification',
         quality: 'cheapest',
         requestsPerMonth: 50_000,
